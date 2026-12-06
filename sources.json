@@ -1,1433 +1,418 @@
 {
     "country_colors": {
-        "Australia": "#0284c7",
-        "Brazil": "#15803d",
-        "China": "#dc2626",
-        "Cuba": "#c2410c",
-        "Greece": "#0f766e",
-        "Iran": "#6d28d9",
-        "Lebanon": "#be185d",
-        "Pakistan": "#047857",
-        "Palestine": "#7c2d12",
-        "Qatar": "#0d9488",
-        "Saudi Arabia": "#92400e",
-        "Somalia": "#991b1b",
-        "Taiwan": "#a21caf",
-        "United Arab Emirates": "#4d7c0f",
-        "United Kingdom": "#0369a1",
+        "Australia": "#0284c7", "Brazil": "#15803d", "China": "#dc2626",
+        "Cuba": "#c2410c", "Greece": "#0f766e", "Iran": "#6d28d9",
+        "Lebanon": "#be185d", "Pakistan": "#047857", "Palestine": "#7c2d12",
+        "Qatar": "#0d9488", "Saudi Arabia": "#92400e", "Somalia": "#991b1b",
+        "Taiwan": "#a21caf", "United Arab Emirates": "#4d7c0f", "United Kingdom": "#0369a1",
         "United States": "#1d4ed8"
     },
     "date_check_excluded": [
-        {
-            "headline": "Gonzalez returns to Venezuela after two years away",
-            "reason": "first reported 4 December, not 6 December"
-        },
-        {
-            "headline": "Michael Caine dies at 93",
-            "reason": "died and reported 1 December, not 6 December"
-        },
-        {
-            "headline": "Spain election hands the right a majority",
-            "reason": "reported 30 November, not 6 December"
-        },
-        {
-            "headline": "Kim Jong Un visits China for talks with Xi",
-            "reason": "reported 1-2 December, not 6 December"
-        }
+        {"headline": "Gonzalez returns to Venezuela after two years away", "reason": "first reported 4 December, not 6 December"},
+        {"headline": "Michael Caine dies at 93", "reason": "died and reported 1 December, not 6 December"},
+        {"headline": "Spain election hands the right a majority", "reason": "reported 30 November, not 6 December"},
+        {"headline": "Kim Jong Un visits China for talks with Xi", "reason": "reported 1-2 December, not 6 December"}
     ],
     "edition": {
-        "briefs": 21,
-        "canvas": "1024x1024",
-        "date": "2026-12-06",
-        "date_check": "Every story on this page was first reported on Sunday 6 December 2026 in some time zone of the world. Four candidate stories were left out because their first reports belong to earlier days, and they are named in the DATE CHECK box on the page.",
-        "day": "Sunday 6 December 2026",
-        "features": 3,
-        "grid": 10,
-        "masthead": "THE WORLD IN ONE DAY",
-        "paper": "cream",
-        "regions_count": 7,
-        "slug": "news-image-20261206",
-        "story_count": 34,
-        "title": "The World in One Day"
+        "briefs": 21, "canvas": "1024x1024", "date": "2026-12-06", "day": "Sunday 6 December 2026",
+        "features": 3, "grid": 10, "masthead": "THE WORLD IN ONE DAY", "paper": "cream",
+        "regions_count": 7, "slug": "news-image-20261206", "story_count": 34, "title": "The World in One Day",
+        "date_check": "Every story on this page was first reported on Sunday 6 December 2026 in some time zone of the world. Four candidate stories were left out because their first reports belong to earlier days, and they are named in the DATE CHECK box on the page."
     },
     "numbers": [
-        {
-            "label": "Fujian tunnel dead",
-            "value": "26"
-        },
-        {
-            "label": "Russian dead, MI6 says",
-            "value": "600,000+"
-        },
-        {
-            "label": "Pentagon budget ask",
-            "value": "$1.5T"
-        },
-        {
-            "label": "Pakistan mine dead",
-            "value": "8"
-        },
-        {
-            "label": "Man Utd 3-1 Coventry",
-            "value": "3-1"
-        },
-        {
-            "label": "Years sought: Mangione",
-            "value": "25"
-        }
+        {"label": "Fujian tunnel dead", "value": "26"},
+        {"label": "Russian dead, MI6 says", "value": "600,000+"},
+        {"label": "Pentagon budget ask", "value": "$1.5T"},
+        {"label": "Pakistan mine dead", "value": "8"},
+        {"label": "Man Utd 3-1 Coventry", "value": "3-1"},
+        {"label": "Years sought: Mangione", "value": "25"}
     ],
     "regions": {
-        "AFRICA": 1,
-        "ASIA": 4,
-        "EUROPE": 5,
-        "MIDDLE EAST": 7,
-        "NORTH AMERICA": 15,
-        "OCEANIA": 1,
-        "SOUTH AMERICA": 1
+        "AFRICA": 1, "ASIA": 4, "EUROPE": 5, "MIDDLE EAST": 7,
+        "NORTH AMERICA": 15, "OCEANIA": 1, "SOUTH AMERICA": 1
     },
     "stories": [
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Five outlets carried the execution the same day",
-            "context": "The case had run through the courts for years before the sentence was carried out at the same Texas base where the shooting happened.",
-            "desk_notes": "Lead story of the day. The execution is the hardest fact on the page, so the headline names the method plainly and the summary carries the toll and the 1961 marker.",
-            "facts": [
-                "First US military execution since 1961",
-                "13 people killed in the 2009 Fort Hood shooting",
-                "Execution followed a years-long legal battle"
-            ],
-            "headline": "Firing squad ends Fort Hood killer's long wait",
-            "n": 1,
-            "numbers": {
-                "dead_2009": 13,
-                "first_since": 1961
-            },
-            "outlets": [
-                "AP News",
-                "Al Jazeera",
-                "BBC News",
-                "Reuters",
-                "The Guardian"
-            ],
-            "panel": "firing squad",
-            "place": {
-                "city": "Fort Hood, Texas",
-                "country": "United States",
-                "lat": 31.1,
-                "lon": -97.8
-            },
-            "region": "NORTH AMERICA",
-            "scene": "courthouse",
-            "summary": [
-                "The former Army major who shot dead 13 people",
-                "at Fort Hood in 2009 was put to death by firing",
-                "squad, the first US military execution since 1961."
-            ],
-            "tier": "feature",
-            "urls": [
-                "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-                "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
-                "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss"
-            ],
-            "utc": "00:30",
-            "watch_next": "Whether the Pentagon comments further and whether other death-row military cases move."
+            "n": 1, "tier": "feature", "utc": "00:30", "region": "NORTH AMERICA",
+            "certainty": "CONFIRMED", "certainty_basis": "Five outlets carried the execution the same day",
+            "headline": "Firing squad ends Fort Hood killer's long wait", "panel": "firing squad", "scene": "courthouse",
+            "place": {"city": "Fort Hood, Texas", "country": "United States", "lat": 31.1, "lon": -97.8},
+            "summary": ["The former Army major who shot dead 13 people", "at Fort Hood in 2009 was put to death by firing", "squad, the first US military execution since 1961."],
+            "facts": ["First US military execution since 1961", "13 people killed in the 2009 Fort Hood shooting", "Execution followed a years-long legal battle"],
+            "outlets": ["AP News", "Al Jazeera", "BBC News", "Reuters", "The Guardian"],
+            "numbers": {"dead_2009": 13, "first_since": 1961}, "urls": ["https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss", "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution", "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss"],
+            "context": "The case had run through the courts for years before the sentence was carried out at the same Texas base where the shooting happened.", "desk_notes": "Lead story of the day. The execution is the hardest fact on the page, so the headline names the method plainly and the summary carries the toll and the 1961 marker.", "watch_next": "Whether the Pentagon comments further and whether other death-row military cases move."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Four outlets carried the downing and the rescue the same day",
-            "context": "The loss comes as US-Iran tension runs high around the strait, with Washington also looking into whether its own fire played a part.",
-            "desk_notes": "Second feature because it pairs a rescue with a mystery: the pilot is safe, the cause is not known, and the panel must not present a guess as fact.",
-            "facts": [
-                "F-16 went down near the Strait of Hormuz",
-                "Pilot rescued by an uncrewed vessel",
-                "President said the pilot was in great shape",
-                "Cause of the loss still unknown"
-            ],
-            "headline": "US jet down in the Gulf, pilot pulled from the sea",
-            "n": 2,
-            "numbers": {
-                "crew_rescued": 1
-            },
-            "outlets": [
-                "AP News",
-                "BBC News",
-                "DW",
-                "Reuters"
-            ],
-            "panel": "jet down",
-            "place": {
-                "city": "Bandar Abbas",
-                "country": "Iran",
-                "lat": 27.2,
-                "lon": 56.3
-            },
-            "region": "MIDDLE EAST",
-            "scene": "jet",
-            "summary": [
-                "An American F-16 went down near the Strait of",
-                "Hormuz and its pilot was rescued by an uncrewed",
-                "boat. What brought the jet down is still unclear."
-            ],
-            "tier": "feature",
-            "urls": [
-                "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-                "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf"
-            ],
-            "utc": "01:00",
-            "watch_next": "The friendly-fire inquiry and any Iranian claim about the rescue boat."
+            "n": 2, "tier": "feature", "utc": "01:00", "region": "MIDDLE EAST",
+            "certainty": "CONFIRMED", "certainty_basis": "Four outlets carried the downing and the rescue the same day",
+            "headline": "US jet down in the Gulf, pilot pulled from the sea", "panel": "jet down", "scene": "jet",
+            "place": {"city": "Bandar Abbas", "country": "Iran", "lat": 27.2, "lon": 56.3},
+            "summary": ["An American F-16 went down near the Strait of", "Hormuz and its pilot was rescued by an uncrewed", "boat. What brought the jet down is still unclear."],
+            "facts": ["F-16 went down near the Strait of Hormuz", "Pilot rescued by an uncrewed vessel", "President said the pilot was in great shape", "Cause of the loss still unknown"],
+            "outlets": ["AP News", "BBC News", "DW", "Reuters"],
+            "numbers": {"crew_rescued": 1}, "urls": ["https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss", "https://www.dw.com/en/us-f-16-fighter-jet-goes-down-near-strait-of-hormuz/a-80147208?maca=en-rss-en-world-4025-rdf"],
+            "context": "The loss comes as US-Iran tension runs high around the strait, with Washington also looking into whether its own fire played a part.", "desk_notes": "Second feature because it pairs a rescue with a mystery: the pilot is safe, the cause is not known, and the panel must not present a guess as fact.", "watch_next": "The friendly-fire inquiry and any Iranian claim about the rescue boat."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "State media plus BBC and wire reporting agree on the toll",
-            "context": "The tunnel sits on the Shenyang-Haikou expressway; the lorry driver detached the burning trailer and drove clear while a bus full of passengers was caught behind it.",
-            "desk_notes": "Third feature on the human toll. The toll is the number the whole page returns to, so it also anchors the numbers strip.",
-            "facts": [
-                "26 people killed in the Jikeng Tunnel fire",
-                "22 died at the scene, 4 more in hospital",
-                "10 others treated for smoke inhalation",
-                "Fire began in a lorry tyre about 600 metres from the exit"
-            ],
-            "headline": "Tunnel fire traps a bus, 26 dead in China",
-            "n": 3,
-            "numbers": {
-                "dead": 26,
-                "metres_from_exit": 600,
-                "treated": 10
-            },
-            "outlets": [
-                "CCTV",
-                "Xinhua",
-                "BBC News",
-                "AP News",
-                "South China Morning Post"
-            ],
-            "panel": "tunnel fire",
-            "place": {
-                "city": "Ningde, Fujian",
-                "country": "China",
-                "lat": 26.7,
-                "lon": 119.5
-            },
-            "region": "ASIA",
-            "scene": "tunnel",
-            "summary": [
-                "A lorry caught fire inside a highway tunnel in",
-                "Fujian and the smoke trapped the vehicles behind",
-                "it. Twenty-six people died; ten more were treated."
-            ],
-            "tier": "feature",
-            "urls": [
-                "https://www.chiangraitimes.com/china/tunnel-truck-fire-in-china/",
-                "https://bahamasspectator.com/fire-breaks-out-in-chinese-traffic-tunnel-kills-26/"
-            ],
-            "utc": "21:12",
-            "watch_next": "The State Council work-safety inquiry and any charges over the lorry."
+            "n": 3, "tier": "feature", "utc": "21:12", "region": "ASIA",
+            "certainty": "CONFIRMED", "certainty_basis": "State media plus BBC and wire reporting agree on the toll",
+            "headline": "Tunnel fire traps a bus, 26 dead in China", "panel": "tunnel fire", "scene": "tunnel",
+            "place": {"city": "Ningde, Fujian", "country": "China", "lat": 26.7, "lon": 119.5},
+            "summary": ["A lorry caught fire inside a highway tunnel in", "Fujian and the smoke trapped the vehicles behind", "it. Twenty-six people died; ten more were treated."],
+            "facts": ["26 people killed in the Jikeng Tunnel fire", "22 died at the scene, 4 more in hospital", "10 others treated for smoke inhalation", "Fire began in a lorry tyre about 600 metres from the exit"],
+            "outlets": ["CCTV", "Xinhua", "BBC News", "AP News", "South China Morning Post"],
+            "numbers": {"dead": 26, "metres_from_exit": 600, "treated": 10}, "urls": ["https://www.chiangraitimes.com/china/tunnel-truck-fire-in-china/", "https://bahamasspectator.com/fire-breaks-out-in-chinese-traffic-tunnel-kills-26/"],
+            "context": "The tunnel sits on the Shenyang-Haikou expressway; the lorry driver detached the burning trailer and drove clear while a bus full of passengers was caught behind it.", "desk_notes": "Third feature on the human toll. The toll is the number the whole page returns to, so it also anchors the numbers strip.", "watch_next": "The State Council work-safety inquiry and any charges over the lorry."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Three outlets agree on the toll and the hostages",
-            "context": "The target was the Reko Diq copper-gold project in Balochistan; separatist gunmen stormed the camp, held staff hostage, and were all killed by security forces.",
-            "desk_notes": "Grid lead. Keep the toll exact: three foreign staff and five Pakistanis among the dead, plus one soldier killed in the rescue fight.",
-            "facts": [
-                "8 hostages killed, including 3 foreign staff",
-                "Dozens of staff held hostage during the raid",
-                "All 7 gunmen killed by security forces",
-                "One Pakistani soldier killed in the fighting"
-            ],
-            "headline": "Gunmen storm Pakistan mine, eight hostages killed",
-            "n": 4,
-            "numbers": {
-                "dead": 8,
-                "gunmen_killed": 7,
-                "hostages_held": "dozens"
-            },
-            "outlets": [
-                "Al Jazeera",
-                "BBC News",
-                "DW",
-                "South China Morning Post"
-            ],
-            "panel": "mine attack",
-            "place": {
-                "city": "Reko Diq, Balochistan",
-                "country": "Pakistan",
-                "lat": 28.9,
-                "lon": 62.0
-            },
-            "region": "ASIA",
-            "scene": "mine",
-            "summary": [
-                "Gunmen stormed a mine camp in",
-                "Balochistan; eight hostages died."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-                "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-                "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"
-            ],
-            "utc": "23:09",
-            "watch_next": "Whether the hostage count is revised and what Barrick says about the site."
+            "n": 4, "tier": "grid", "utc": "23:09", "region": "ASIA",
+            "certainty": "CONFIRMED", "certainty_basis": "Three outlets agree on the toll and the hostages",
+            "headline": "Gunmen storm Pakistan mine, eight hostages killed", "panel": "mine attack", "scene": "mine",
+            "place": {"city": "Reko Diq, Balochistan", "country": "Pakistan", "lat": 28.9, "lon": 62.0},
+            "summary": ["Gunmen stormed a mine camp in", "Balochistan; eight hostages died."],
+            "facts": ["8 hostages killed, including 3 foreign staff", "Dozens of staff held hostage during the raid", "All 7 gunmen killed by security forces", "One Pakistani soldier killed in the fighting"],
+            "outlets": ["Al Jazeera", "BBC News", "DW", "South China Morning Post"],
+            "numbers": {"dead": 8, "gunmen_killed": 7, "hostages_held": "dozens"}, "urls": ["https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss", "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss", "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"],
+            "context": "The target was the Reko Diq copper-gold project in Balochistan; separatist gunmen stormed the camp, held staff hostage, and were all killed by security forces.", "desk_notes": "Grid lead. Keep the toll exact: three foreign staff and five Pakistanis among the dead, plus one soldier killed in the rescue fight.", "watch_next": "Whether the hostage count is revised and what Barrick says about the site."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Coalition statement carried by wires and regional outlets",
-            "context": "The Houthis threatened sites in Riyadh after the coalition struck Ras Isa; a Houthi missile also hit a pier at the Saudi port of Farasan.",
-            "desk_notes": "The Gulf war thread of the day. The coalition's 'decisive response' wording comes from its own statement, so it stays in quotes in the dossier.",
-            "facts": [
-                "Coalition announced a decisive military response",
-                "Houthis threatened Riyadh sites in turn",
-                "Houthi missile hit a pier at Farasan port"
-            ],
-            "headline": "Coalition hits back as Houthis threaten Riyadh",
-            "n": 5,
-            "numbers": {},
-            "outlets": [
-                "Reuters",
-                "AP News",
-                "Al Jazeera"
-            ],
-            "panel": "Gulf strikes",
-            "place": {
-                "city": "Riyadh",
-                "country": "Saudi Arabia",
-                "lat": 24.7,
-                "lon": 46.7
-            },
-            "region": "MIDDLE EAST",
-            "scene": "missile",
-            "summary": [
-                "The coalition answered Houthi",
-                "strikes; Riyadh sites threatened."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://www.reuters.com/world/middle-east/"
-            ],
-            "utc": "20:00",
-            "watch_next": "Whether Riyadh sites are hit and whether the coalition widens its targets."
+            "n": 5, "tier": "grid", "utc": "20:00", "region": "MIDDLE EAST",
+            "certainty": "CONFIRMED", "certainty_basis": "Coalition statement carried by wires and regional outlets",
+            "headline": "Coalition hits back as Houthis threaten Riyadh", "panel": "Gulf strikes", "scene": "missile",
+            "place": {"city": "Riyadh", "country": "Saudi Arabia", "lat": 24.7, "lon": 46.7},
+            "summary": ["The coalition answered Houthi", "strikes; Riyadh sites threatened."],
+            "facts": ["Coalition announced a decisive military response", "Houthis threatened Riyadh sites in turn", "Houthi missile hit a pier at Farasan port"],
+            "outlets": ["Reuters", "AP News", "Al Jazeera"],
+            "numbers": {}, "urls": ["https://www.reuters.com/world/middle-east/"],
+            "context": "The Houthis threatened sites in Riyadh after the coalition struck Ras Isa; a Houthi missile also hit a pier at the Saudi port of Farasan.", "desk_notes": "The Gulf war thread of the day. The coalition's 'decisive response' wording comes from its own statement, so it stays in quotes in the dossier.", "watch_next": "Whether Riyadh sites are hit and whether the coalition widens its targets."
         },
         {
-            "certainty": "OFFICIAL",
-            "certainty_basis": "The MI6 chief's own speech, carried by Reuters and the BBC",
-            "context": "The chief spoke as Britain warned that AI-boosted Russian disinformation would be a major test in the coming year, and as Kyiv came under attack for a fifth straight day.",
-            "desk_notes": "Official label because the figure comes from the spy chief on the record. The toll is his claim, so the panel attributes it to him, never as our own count.",
-            "facts": [
-                "More than 600,000 Russian troops killed, MI6 chief says",
-                "Warning covers sabotage, assassinations and cyber attacks",
-                "AI-boosted Russian lies flagged ahead of elections"
-            ],
-            "headline": "Spy chief puts Russian war dead past 600,000",
-            "n": 6,
-            "numbers": {
-                "russian_dead_claimed": 600000
-            },
-            "outlets": [
-                "Reuters",
-                "BBC News",
-                "Sky News"
-            ],
-            "panel": "spy chief",
-            "place": {
-                "city": "London",
-                "country": "United Kingdom",
-                "lat": 51.5,
-                "lon": -0.1
-            },
-            "region": "EUROPE",
-            "scene": "microphone",
-            "summary": [
-                "MI6 chief says 600,000 Russian",
-                "troops have died in Ukraine."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://www.reuters.com/business/media-telecom/britain-has-its-work-cut-out-deal-with-russian-misinformation-uk-spy-chief-says-2026-12-06/"
-            ],
-            "utc": "00:00",
-            "watch_next": "Whether Moscow answers the figure and what Kyiv says about the toll."
+            "n": 6, "tier": "grid", "utc": "00:00", "region": "EUROPE",
+            "certainty": "OFFICIAL", "certainty_basis": "The MI6 chief's own speech, carried by Reuters and the BBC",
+            "headline": "Spy chief puts Russian war dead past 600,000", "panel": "spy chief", "scene": "microphone",
+            "place": {"city": "London", "country": "United Kingdom", "lat": 51.5, "lon": -0.1},
+            "summary": ["MI6 chief says 600,000 Russian", "troops have died in Ukraine."],
+            "facts": ["More than 600,000 Russian troops killed, MI6 chief says", "Warning covers sabotage, assassinations and cyber attacks", "AI-boosted Russian lies flagged ahead of elections"],
+            "outlets": ["Reuters", "BBC News", "Sky News"],
+            "numbers": {"russian_dead_claimed": 600000}, "urls": ["https://www.reuters.com/business/media-telecom/britain-has-its-work-cut-out-deal-with-russian-misinformation-uk-spy-chief-says-2026-12-06/"],
+            "context": "The chief spoke as Britain warned that AI-boosted Russian disinformation would be a major test in the coming year, and as Kyiv came under attack for a fifth straight day.", "desk_notes": "Official label because the figure comes from the spy chief on the record. The toll is his claim, so the panel attributes it to him, never as our own count.", "watch_next": "Whether Moscow answers the figure and what Kyiv says about the toll."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Four outlets carried the appointment the same day",
-            "context": "Waltz, the UN ambassador, takes over in January after the post sat empty following a five-day tenure in October; the move follows the Signalgate episode.",
-            "desk_notes": "A personnel story with a long tail. The headline names the man and the job; the summary carries the January start and the vacancy behind it.",
-            "facts": [
-                "Waltz to take over as press secretary in January",
-                "Post vacant after a five-day tenure in October",
-                "Waltz is currently UN ambassador"
-            ],
-            "headline": "Trump hands press job to Mike Waltz",
-            "n": 7,
-            "numbers": {},
-            "outlets": [
-                "Al Jazeera",
-                "BBC News",
-                "DW",
-                "Reuters"
-            ],
-            "panel": "press job",
-            "place": {
-                "city": "Washington",
-                "country": "United States",
-                "lat": 38.9,
-                "lon": -77.0
-            },
-            "region": "NORTH AMERICA",
-            "scene": "podium",
-            "summary": [
-                "Trump named his UN ambassador",
-                "press secretary from January."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-                "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss",
-                "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf"
-            ],
-            "utc": "22:00",
-            "watch_next": "The first briefing and who fills the UN ambassador post."
+            "n": 7, "tier": "grid", "utc": "22:00", "region": "NORTH AMERICA",
+            "certainty": "CONFIRMED", "certainty_basis": "Four outlets carried the appointment the same day",
+            "headline": "Trump hands press job to Mike Waltz", "panel": "press job", "scene": "podium",
+            "place": {"city": "Washington", "country": "United States", "lat": 38.9, "lon": -77.0},
+            "summary": ["Trump named his UN ambassador", "press secretary from January."],
+            "facts": ["Waltz to take over as press secretary in January", "Post vacant after a five-day tenure in October", "Waltz is currently UN ambassador"],
+            "outlets": ["Al Jazeera", "BBC News", "DW", "Reuters"],
+            "numbers": {}, "urls": ["https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss", "https://www.aljazeera.com/news/2026/12/5/who-is-mike-waltz-donald-trumps-new-white-house-press-secretary?traffic_source=rss", "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf"],
+            "context": "Waltz, the UN ambassador, takes over in January after the post sat empty following a five-day tenure in October; the move follows the Signalgate episode.", "desk_notes": "A personnel story with a long tail. The headline names the man and the job; the summary carries the January start and the vacancy behind it.", "watch_next": "The first briefing and who fills the UN ambassador post."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "BBC and Al Jazeera agree on the announcement and the protests behind it",
-            "context": "The move follows days of street protests by Hezbollah supporters and marks a sharp rise in Lebanon's political tension.",
-            "desk_notes": "A claim by one party, but the announcement itself is confirmed by two outlets, so the story is CONFIRMED as an announcement, not as a fact about the group's strength.",
-            "facts": [
-                "Hezbollah chief announced a political movement",
-                "Aim stated as defending the group's existence",
-                "Follows days of protests by supporters"
-            ],
-            "headline": "Hezbollah turns to politics to defend itself",
-            "n": 8,
-            "numbers": {},
-            "outlets": [
-                "Al Jazeera",
-                "BBC News"
-            ],
-            "panel": "Hezbollah move",
-            "place": {
-                "city": "Beirut",
-                "country": "Lebanon",
-                "lat": 33.9,
-                "lon": 35.5
-            },
-            "region": "MIDDLE EAST",
-            "scene": "crowd",
-            "summary": [
-                "Hezbollah launches a political",
-                "drive after days of protests."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-                "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"
-            ],
-            "utc": "19:00",
-            "watch_next": "Whether the movement takes shape as a party and how Beirut's government answers."
+            "n": 8, "tier": "grid", "utc": "19:00", "region": "MIDDLE EAST",
+            "certainty": "CONFIRMED", "certainty_basis": "BBC and Al Jazeera agree on the announcement and the protests behind it",
+            "headline": "Hezbollah turns to politics to defend itself", "panel": "Hezbollah move", "scene": "crowd",
+            "place": {"city": "Beirut", "country": "Lebanon", "lat": 33.9, "lon": 35.5},
+            "summary": ["Hezbollah launches a political", "drive after days of protests."],
+            "facts": ["Hezbollah chief announced a political movement", "Aim stated as defending the group's existence", "Follows days of protests by supporters"],
+            "outlets": ["Al Jazeera", "BBC News"],
+            "numbers": {}, "urls": ["https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss", "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss"],
+            "context": "The move follows days of street protests by Hezbollah supporters and marks a sharp rise in Lebanon's political tension.", "desk_notes": "A claim by one party, but the announcement itself is confirmed by two outlets, so the story is CONFIRMED as an announcement, not as a fact about the group's strength.", "watch_next": "Whether the movement takes shape as a party and how Beirut's government answers."
         },
         {
-            "certainty": "OFFICIAL",
-            "certainty_basis": "The company's own filing and disclosure, carried by wires",
-            "context": "The delay lands as the chipmaker faces questions in Congress, where its chief said he could not recall details more than 250 times in closed-door testimony.",
-            "desk_notes": "Official label because the filing delay and the control lapses are the company's own disclosure. The stock fall belongs in the numbers strip, not this panel.",
-            "facts": [
-                "Quarterly 10-Q filing delayed",
-                "Company cites material weaknesses in financial controls",
-                "Chief and a former executive named in an independent inquiry",
-                "Shipments to Taiwan under review for US law compliance"
-            ],
-            "headline": "Nvidia delays its filing over control lapses",
-            "n": 9,
-            "numbers": {
-                "stock_fall_pct": 7.81
-            },
-            "outlets": [
-                "Reuters",
-                "Associated Press",
-                "Bloomberg"
-            ],
-            "panel": "chip filing",
-            "place": {
-                "city": "Santa Clara, California",
-                "country": "United States",
-                "lat": 37.4,
-                "lon": -122.0
-            },
-            "region": "NORTH AMERICA",
-            "scene": "chip",
-            "summary": [
-                "Nvidia delayed its quarterly",
-                "filing over control lapses."
-            ],
-            "tier": "grid",
-            "urls": [],
-            "utc": "18:00",
-            "watch_next": "When the 10-Q lands and what the inquiry finds on Taiwan shipments."
+            "n": 9, "tier": "grid", "utc": "18:00", "region": "NORTH AMERICA",
+            "certainty": "OFFICIAL", "certainty_basis": "The company's own filing and disclosure, carried by wires",
+            "headline": "Nvidia delays its filing over control lapses", "panel": "chip filing", "scene": "chip",
+            "place": {"city": "Santa Clara, California", "country": "United States", "lat": 37.4, "lon": -122.0},
+            "summary": ["Nvidia delayed its quarterly", "filing over control lapses."],
+            "facts": ["Quarterly 10-Q filing delayed", "Company cites material weaknesses in financial controls", "Chief and a former executive named in an independent inquiry", "Shipments to Taiwan under review for US law compliance"],
+            "outlets": ["Reuters", "Associated Press", "Bloomberg"],
+            "numbers": {"stock_fall_pct": 7.81}, "urls": [],
+            "context": "The delay lands as the chipmaker faces questions in Congress, where its chief said he could not recall details more than 250 times in closed-door testimony.", "desk_notes": "Official label because the filing delay and the control lapses are the company's own disclosure. The stock fall belongs in the numbers strip, not this panel.", "watch_next": "When the 10-Q lands and what the inquiry finds on Taiwan shipments."
         },
         {
-            "certainty": "OFFICIAL",
-            "certainty_basis": "Joint company statement, carried by The Verge and wires",
-            "context": "Both labs found the weakness while testing unreleased models and told the US government; the disclosure echoes a 2 December NSA call to move faster to post-quantum standards.",
-            "desk_notes": "Two labs, one finding, on the record. The panel must keep the finding as a weakness found in testing, not as an attack that happened.",
-            "facts": [
-                "Weakness found in the maths behind internet cryptography",
-                "Disclosed to the US government",
-                "Follows a 2 December NSA post-quantum warning",
-                "Both labs speeding up safeguards on their models"
-            ],
-            "headline": "AI labs find a crack in web encryption",
-            "n": 10,
-            "numbers": {},
-            "outlets": [
-                "The Verge",
-                "Associated Press",
-                "Reuters"
-            ],
-            "panel": "crypto flaw",
-            "place": {
-                "city": "San Francisco",
-                "country": "United States",
-                "lat": 37.8,
-                "lon": -122.4
-            },
-            "region": "NORTH AMERICA",
-            "scene": "padlock",
-            "summary": [
-                "Both labs found a weakness in",
-                "web cryptography and told the US."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://www.theverge.com/"
-            ],
-            "utc": "17:00",
-            "watch_next": "Whether a fix timeline appears and what the NSA says next."
+            "n": 10, "tier": "grid", "utc": "17:00", "region": "NORTH AMERICA",
+            "certainty": "OFFICIAL", "certainty_basis": "Joint company statement, carried by The Verge and wires",
+            "headline": "AI labs find a crack in web encryption", "panel": "crypto flaw", "scene": "padlock",
+            "place": {"city": "San Francisco", "country": "United States", "lat": 37.8, "lon": -122.4},
+            "summary": ["Both labs found a weakness in", "web cryptography and told the US."],
+            "facts": ["Weakness found in the maths behind internet cryptography", "Disclosed to the US government", "Follows a 2 December NSA post-quantum warning", "Both labs speeding up safeguards on their models"],
+            "outlets": ["The Verge", "Associated Press", "Reuters"],
+            "numbers": {}, "urls": ["https://www.theverge.com/"],
+            "context": "Both labs found the weakness while testing unreleased models and told the US government; the disclosure echoes a 2 December NSA call to move faster to post-quantum standards.", "desk_notes": "Two labs, one finding, on the record. The panel must keep the finding as a weakness found in testing, not as an attack that happened.", "watch_next": "Whether a fix timeline appears and what the NSA says next."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Reuters, NBC, Sky and the Times agree on the score and the protest",
-            "context": "Fans blocked the team bus at Carrington for about three hours, pushing kick-off back 95 minutes; the win ended an 11-match winless league run and was Pochettino's first in charge.",
-            "desk_notes": "The sports story of the day and the only grid card with a protest in it. The headline carries the score; the summary carries the delay and the run it ended.",
-            "facts": [
-                "Manchester United 3, Coventry City 1",
-                "Cunha scored twice in the 8th and 10th minutes",
-                "Fernandes made it 3-0 in the 30th minute",
-                "Kick-off delayed 95 minutes by a fan protest",
-                "First league win for Pochettino; ends an 11-match winless run"
-            ],
-            "headline": "United win 3-1 after fans delay the bus",
-            "n": 11,
-            "numbers": {
-                "goals_cunha": 2,
-                "winless_run_ended": 11,
-                "delay_minutes": 95
-            },
-            "outlets": [
-                "Reuters",
-                "NBC Sports",
-                "Sky Sports",
-                "The Times"
-            ],
-            "panel": "United win",
-            "place": {
-                "city": "Manchester",
-                "country": "United Kingdom",
-                "lat": 53.5,
-                "lon": -2.2
-            },
-            "region": "EUROPE",
-            "scene": "stadium",
-            "summary": [
-                "United beat Coventry 3-1 after",
-                "a protest delayed kick-off."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://www.reuters.com/sports/soccer/protest-progress-pochettino-man-united-finally-have-day-savour-2026-12-05/",
-                "https://www.nbcsports.com/soccer/live/manchester-united-vs-coventry-live-updates-score-goals-highlights-stats-2026-december-5",
-                "https://www.skysports.com/football/man-utd-vs-coventry/report/559580"
-            ],
-            "utc": "18:30",
-            "watch_next": "Whether the protest campaign continues and how far United climb."
+            "n": 11, "tier": "grid", "utc": "18:30", "region": "EUROPE",
+            "certainty": "CONFIRMED", "certainty_basis": "Reuters, NBC, Sky and the Times agree on the score and the protest",
+            "headline": "United win 3-1 after fans delay the bus", "panel": "United win", "scene": "stadium",
+            "place": {"city": "Manchester", "country": "United Kingdom", "lat": 53.5, "lon": -2.2},
+            "summary": ["United beat Coventry 3-1 after", "a protest delayed kick-off."],
+            "facts": ["Manchester United 3, Coventry City 1", "Cunha scored twice in the 8th and 10th minutes", "Fernandes made it 3-0 in the 30th minute", "Kick-off delayed 95 minutes by a fan protest", "First league win for Pochettino; ends an 11-match winless run"],
+            "outlets": ["Reuters", "NBC Sports", "Sky Sports", "The Times"],
+            "numbers": {"goals_cunha": 2, "winless_run_ended": 11, "delay_minutes": 95}, "urls": ["https://www.reuters.com/sports/soccer/protest-progress-pochettino-man-united-finally-have-day-savour-2026-12-05/", "https://www.nbcsports.com/soccer/live/manchester-united-vs-coventry-live-updates-score-goals-highlights-stats-2026-december-5", "https://www.skysports.com/football/man-utd-vs-coventry/report/559580"],
+            "context": "Fans blocked the team bus at Carrington for about three hours, pushing kick-off back 95 minutes; the win ended an 11-match winless league run and was Pochettino's first in charge.", "desk_notes": "The sports story of the day and the only grid card with a protest in it. The headline carries the score; the summary carries the delay and the run it ended.", "watch_next": "Whether the protest campaign continues and how far United climb."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "BBC and AP carried the renaming the same day",
-            "context": "The forest is the San Bernardino National Forest; the actor's name had earlier been stripped from a nearby airport.",
-            "desk_notes": "A small story with a big name. Keep it light: the rename is the news, the airport detail is the context.",
-            "facts": [
-                "San Bernardino National Forest renamed after John Wayne",
-                "Actor's name earlier stripped from a nearby airport"
-            ],
-            "headline": "Trump renames a forest for John Wayne",
-            "n": 12,
-            "numbers": {},
-            "outlets": [
-                "AP News",
-                "BBC News"
-            ],
-            "panel": "forest rename",
-            "place": {
-                "city": "San Bernardino, California",
-                "country": "United States",
-                "lat": 34.1,
-                "lon": -117.3
-            },
-            "region": "NORTH AMERICA",
-            "scene": "forest",
-            "summary": [
-                "Trump renamed the San Bernardino",
-                "forest after film star John Wayne."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
-            ],
-            "utc": "21:00",
-            "watch_next": "Whether the renaming draws a legal challenge or a local backlash."
+            "n": 12, "tier": "grid", "utc": "21:00", "region": "NORTH AMERICA",
+            "certainty": "CONFIRMED", "certainty_basis": "BBC and AP carried the renaming the same day",
+            "headline": "Trump renames a forest for John Wayne", "panel": "forest rename", "scene": "forest",
+            "place": {"city": "San Bernardino, California", "country": "United States", "lat": 34.1, "lon": -117.3},
+            "summary": ["Trump renamed the San Bernardino", "forest after film star John Wayne."],
+            "facts": ["San Bernardino National Forest renamed after John Wayne", "Actor's name earlier stripped from a nearby airport"],
+            "outlets": ["AP News", "BBC News"],
+            "numbers": {}, "urls": ["https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"],
+            "context": "The forest is the San Bernardino National Forest; the actor's name had earlier been stripped from a nearby airport.", "desk_notes": "A small story with a big name. Keep it light: the rename is the news, the airport detail is the context.", "watch_next": "Whether the renaming draws a legal challenge or a local backlash."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "F1 timing sheets and motorsport wires agree on the pole lap",
-            "context": "The finale decides third in the championship between Russell, Hamilton and Norris, with Antonelli already champion and Verstappen already second; the 58-lap race runs on Sunday.",
-            "desk_notes": "Pole, not the race: the race itself starts after this edition is built, so the panel must say pole and nothing about a winner.",
-            "facts": [
-                "Hadjar took pole in 1:23.956",
-                "Antonelli second, 0.117 seconds behind",
-                "Russell third, Verstappen fourth",
-                "Season finale, 58 laps, Sunday at Yas Marina"
-            ],
-            "headline": "Hadjar takes a maiden pole in Abu Dhabi",
-            "n": 13,
-            "numbers": {
-                "pole_time": "1:23.956",
-                "gap_seconds": 0.117,
-                "laps": 58
-            },
-            "outlets": [
-                "Formula1.com",
-                "Reuters",
-                "Motorsport wires"
-            ],
-            "panel": "Abu Dhabi pole",
-            "place": {
-                "city": "Abu Dhabi",
-                "country": "United Arab Emirates",
-                "lat": 24.5,
-                "lon": 54.4
-            },
-            "region": "MIDDLE EAST",
-            "scene": "racecar",
-            "summary": [
-                "Hadjar took his first pole at",
-                "Yas Marina, beating Antonelli."
-            ],
-            "tier": "grid",
-            "urls": [
-                "https://rnt-motorsports.com/abu-dhabi-grand-prix-2026-results/"
-            ],
-            "utc": "15:00",
-            "watch_next": "Sunday's race and who takes third in the championship."
+            "n": 13, "tier": "grid", "utc": "15:00", "region": "MIDDLE EAST",
+            "certainty": "CONFIRMED", "certainty_basis": "F1 timing sheets and motorsport wires agree on the pole lap",
+            "headline": "Hadjar takes a maiden pole in Abu Dhabi", "panel": "Abu Dhabi pole", "scene": "racecar",
+            "place": {"city": "Abu Dhabi", "country": "United Arab Emirates", "lat": 24.5, "lon": 54.4},
+            "summary": ["Hadjar took his first pole at", "Yas Marina, beating Antonelli."],
+            "facts": ["Hadjar took pole in 1:23.956", "Antonelli second, 0.117 seconds behind", "Russell third, Verstappen fourth", "Season finale, 58 laps, Sunday at Yas Marina"],
+            "outlets": ["Formula1.com", "Reuters", "Motorsport wires"],
+            "numbers": {"pole_time": "1:23.956", "gap_seconds": 0.117, "laps": 58}, "urls": ["https://rnt-motorsports.com/abu-dhabi-grand-prix-2026-results/"],
+            "context": "The finale decides third in the championship between Russell, Hamilton and Norris, with Antonelli already champion and Verstappen already second; the 58-lap race runs on Sunday.", "desk_notes": "Pole, not the race: the race itself starts after this edition is built, so the panel must say pole and nothing about a winner.", "watch_next": "Sunday's race and who takes third in the championship."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "One wire report carried the talks; the shutdown deadline is next week",
-            "context": "The funding deadline lands next week, and Democrats see the Iran war debate as their bargaining chip.",
-            "desk_notes": "REPORTED, not CONFIRMED: a single wire account of closed-door talks. The panel says Democrats 'see leverage', never that a deal exists.",
-            "facts": [
-                "Government funding deadline falls next week",
-                "Democrats seek curbs on the Iran war in the talks"
-            ],
-            "headline": "Democrats use Iran war as shutdown leverage",
-            "n": 14,
-            "numbers": {},
-            "outlets": [
-                "Associated Press"
-            ],
-            "panel": "shutdown talks",
-            "place": {
-                "city": "Washington",
-                "country": "United States",
-                "lat": 38.9,
-                "lon": -77.0
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "Democrats believe the Iran war debate gives them leverage to curb",
-                "the president's campaign as funding talks head toward a shutdown."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "16:00",
-            "watch_next": "Whether the funding bill carries any Iran curbs."
+            "n": 14, "tier": "brief", "utc": "16:00", "region": "NORTH AMERICA",
+            "certainty": "REPORTED", "certainty_basis": "One wire report carried the talks; the shutdown deadline is next week",
+            "headline": "Democrats use Iran war as shutdown leverage", "panel": "shutdown talks", "scene": "brief",
+            "place": {"city": "Washington", "country": "United States", "lat": 38.9, "lon": -77.0},
+            "summary": ["Democrats believe the Iran war debate gives them leverage to curb", "the president's campaign as funding talks head toward a shutdown."],
+            "facts": ["Government funding deadline falls next week", "Democrats seek curbs on the Iran war in the talks"],
+            "outlets": ["Associated Press"],
+            "numbers": {}, "urls": [],
+            "context": "The funding deadline lands next week, and Democrats see the Iran war debate as their bargaining chip.", "desk_notes": "REPORTED, not CONFIRMED: a single wire account of closed-door talks. The panel says Democrats 'see leverage', never that a deal exists.", "watch_next": "Whether the funding bill carries any Iran curbs."
         },
         {
-            "certainty": "OFFICIAL",
-            "certainty_basis": "The UN chief's own words at the Doha forum",
-            "context": "Guterres spoke in Doha as the strait stayed shut and the US-Iran standoff ran on; he is leaving the post, so the words carry no negotiating power of their own.",
-            "desk_notes": "Official because it is the secretary-general on the record. The panel keeps the two halves of his formula side by side.",
-            "facts": [
-                "Guterres spoke at a forum in Doha",
-                "Hormuz could reopen if Iran's enrichment right is respected",
-                "Formula pairs reopening the strait with accepting enrichment"
-            ],
-            "headline": "UN chief sets a price for reopening Hormuz",
-            "n": 15,
-            "numbers": {},
-            "outlets": [
-                "Associated Press",
-                "Ming Pao"
-            ],
-            "panel": "Hormuz offer",
-            "place": {
-                "city": "Doha",
-                "country": "Qatar",
-                "lat": 25.3,
-                "lon": 51.5
-            },
-            "region": "MIDDLE EAST",
-            "scene": "brief",
-            "summary": [
-                "The outgoing UN chief said in Doha that the US-Iran standoff could",
-                "end if Iran reopened the Strait of Hormuz and Washington accepted",
-                "Iran's right to enrich uranium at home."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "14:00",
-            "watch_next": "Whether either side picks up the formula."
+            "n": 15, "tier": "brief", "utc": "14:00", "region": "MIDDLE EAST",
+            "certainty": "OFFICIAL", "certainty_basis": "The UN chief's own words at the Doha forum",
+            "headline": "UN chief sets a price for reopening Hormuz", "panel": "Hormuz offer", "scene": "brief",
+            "place": {"city": "Doha", "country": "Qatar", "lat": 25.3, "lon": 51.5},
+            "summary": ["The outgoing UN chief said in Doha that the US-Iran standoff could", "end if Iran reopened the Strait of Hormuz and Washington accepted", "Iran's right to enrich uranium at home."],
+            "facts": ["Guterres spoke at a forum in Doha", "Hormuz could reopen if Iran's enrichment right is respected", "Formula pairs reopening the strait with accepting enrichment"],
+            "outlets": ["Associated Press", "Ming Pao"],
+            "numbers": {}, "urls": [],
+            "context": "Guterres spoke in Doha as the strait stayed shut and the US-Iran standoff ran on; he is leaving the post, so the words carry no negotiating power of their own.", "desk_notes": "Official because it is the secretary-general on the record. The panel keeps the two halves of his formula side by side.", "watch_next": "Whether either side picks up the formula."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "Wall Street Journal report carried by wires",
-            "context": "Iran has also claimed it recovered the drone boat that rescued the pilot, which would complicate the inquiry.",
-            "desk_notes": "REPORTED: a single-paper inquiry story. The panel never states friendly fire as fact, only that it is being investigated.",
-            "facts": [
-                "US investigating whether friendly fire downed the F-16",
-                "Iran claims it recovered the rescue drone boat"
-            ],
-            "headline": "US asks if its own fire downed the F-16",
-            "n": 16,
-            "numbers": {},
-            "outlets": [
-                "Wall Street Journal"
-            ],
-            "panel": "F-16 inquiry",
-            "place": {
-                "city": "Washington",
-                "country": "United States",
-                "lat": 38.9,
-                "lon": -77.0
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "The US is investigating whether friendly fire brought down the F-16",
-                "near Iran, while Tehran claims it recovered the drone boat that",
-                "rescued the pilot."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "13:00",
-            "watch_next": "The inquiry's first findings."
+            "n": 16, "tier": "brief", "utc": "13:00", "region": "NORTH AMERICA",
+            "certainty": "REPORTED", "certainty_basis": "Wall Street Journal report carried by wires",
+            "headline": "US asks if its own fire downed the F-16", "panel": "F-16 inquiry", "scene": "brief",
+            "place": {"city": "Washington", "country": "United States", "lat": 38.9, "lon": -77.0},
+            "summary": ["The US is investigating whether friendly fire brought down the F-16", "near Iran, while Tehran claims it recovered the drone boat that", "rescued the pilot."],
+            "facts": ["US investigating whether friendly fire downed the F-16", "Iran claims it recovered the rescue drone boat"],
+            "outlets": ["Wall Street Journal"],
+            "numbers": {}, "urls": [],
+            "context": "Iran has also claimed it recovered the drone boat that rescued the pilot, which would complicate the inquiry.", "desk_notes": "REPORTED: a single-paper inquiry story. The panel never states friendly fire as fact, only that it is being investigated.", "watch_next": "The inquiry's first findings."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "A Reuters exclusive carried by regional outlets",
-            "context": "The test, in late October, used a satellite to fire a projectile at a ground-launched missile; it is the first such demonstration made public.",
-            "desk_notes": "REPORTED on a single wire's exclusive. The panel attributes the test to Reuters and keeps the 'first publicly known' qualifier.",
-            "facts": [
-                "China used a satellite to try to intercept a missile",
-                "Test took place in late October",
-                "First publicly known test of its kind",
-                "Satellite named as Shiyan-33 in reports"
-            ],
-            "headline": "China tested a missile kill from orbit",
-            "n": 17,
-            "numbers": {},
-            "outlets": [
-                "Reuters"
-            ],
-            "panel": "space test",
-            "place": {
-                "city": "Beijing",
-                "country": "China",
-                "lat": 39.9,
-                "lon": 116.4
-            },
-            "region": "ASIA",
-            "scene": "brief",
-            "summary": [
-                "Reuters reported that China used a satellite in orbit to try to",
-                "intercept a missile fired from the ground, the first such test",
-                "made public."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "12:00",
-            "watch_next": "Whether Washington confirms the test."
+            "n": 17, "tier": "brief", "utc": "12:00", "region": "ASIA",
+            "certainty": "REPORTED", "certainty_basis": "A Reuters exclusive carried by regional outlets",
+            "headline": "China tested a missile kill from orbit", "panel": "space test", "scene": "brief",
+            "place": {"city": "Beijing", "country": "China", "lat": 39.9, "lon": 116.4},
+            "summary": ["Reuters reported that China used a satellite in orbit to try to", "intercept a missile fired from the ground, the first such test", "made public."],
+            "facts": ["China used a satellite to try to intercept a missile", "Test took place in late October", "First publicly known test of its kind", "Satellite named as Shiyan-33 in reports"],
+            "outlets": ["Reuters"],
+            "numbers": {}, "urls": [],
+            "context": "The test, in late October, used a satellite to fire a projectile at a ground-launched missile; it is the first such demonstration made public.", "desk_notes": "REPORTED on a single wire's exclusive. The panel attributes the test to Reuters and keeps the 'first publicly known' qualifier.", "watch_next": "Whether Washington confirms the test."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Company event covered by trade and wire outlets",
-            "context": "The ceremony was for the fifth fab at the Arizona site, with a southern expansion unveiled for the first time; Trump called it the largest industrial investment in US history.",
-            "desk_notes": "A business story with a political frame. The panel keeps TSMC's own investment figure, 265 billion dollars, separate from the extra 100 billion reported elsewhere.",
-            "facts": [
-                "Ground broken on TSMC's fifth Arizona fab",
-                "Trump attended with Apple, AMD, Broadcom and Qualcomm chiefs",
-                "Total investment stated at 265 billion dollars"
-            ],
-            "headline": "TSMC breaks ground on a fifth Arizona fab",
-            "n": 18,
-            "numbers": {
-                "investment_usd_billion": 265
-            },
-            "outlets": [
-                "Associated Press",
-                "Liberty Times"
-            ],
-            "panel": "TSMC fab",
-            "place": {
-                "city": "Phoenix, Arizona",
-                "country": "United States",
-                "lat": 33.4,
-                "lon": -112.1
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "TSMC broke ground on its fifth Arizona chip plant with the president",
-                "in attendance, unveiling a southern expansion of the complex for",
-                "the first time."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "11:00",
-            "watch_next": "Whether the extra 100 billion dollars of investment is confirmed."
+            "n": 18, "tier": "brief", "utc": "11:00", "region": "NORTH AMERICA",
+            "certainty": "CONFIRMED", "certainty_basis": "Company event covered by trade and wire outlets",
+            "headline": "TSMC breaks ground on a fifth Arizona fab", "panel": "TSMC fab", "scene": "brief",
+            "place": {"city": "Phoenix, Arizona", "country": "United States", "lat": 33.4, "lon": -112.1},
+            "summary": ["TSMC broke ground on its fifth Arizona chip plant with the president", "in attendance, unveiling a southern expansion of the complex for", "the first time."],
+            "facts": ["Ground broken on TSMC's fifth Arizona fab", "Trump attended with Apple, AMD, Broadcom and Qualcomm chiefs", "Total investment stated at 265 billion dollars"],
+            "outlets": ["Associated Press", "Liberty Times"],
+            "numbers": {"investment_usd_billion": 265}, "urls": [],
+            "context": "The ceremony was for the fifth fab at the Arizona site, with a southern expansion unveiled for the first time; Trump called it the largest industrial investment in US history.", "desk_notes": "A business story with a political frame. The panel keeps TSMC's own investment figure, 265 billion dollars, separate from the extra 100 billion reported elsewhere.", "watch_next": "Whether the extra 100 billion dollars of investment is confirmed."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Court outcome carried by wires and week recaps",
-            "context": "Bolton, a former national security adviser, was found guilty of mishandling classified material.",
-            "desk_notes": "Short and exact: the sentence is the news, six months, and the charge is named once.",
-            "facts": [
-                "John Bolton jailed for six months",
-                "Convicted of mishandling classified material"
-            ],
-            "headline": "Bolton jailed six months over secret files",
-            "n": 19,
-            "numbers": {
-                "sentence_months": 6
-            },
-            "outlets": [
-                "Associated Press",
-                "Reuters"
-            ],
-            "panel": "Bolton jailed",
-            "place": {
-                "city": "Washington",
-                "country": "United States",
-                "lat": 38.9,
-                "lon": -77.0
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "Former Trump adviser John Bolton was jailed for six months after a",
-                "court found him guilty of mishandling classified material."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "10:00",
-            "watch_next": "Whether Bolton appeals."
+            "n": 19, "tier": "brief", "utc": "10:00", "region": "NORTH AMERICA",
+            "certainty": "CONFIRMED", "certainty_basis": "Court outcome carried by wires and week recaps",
+            "headline": "Bolton jailed six months over secret files", "panel": "Bolton jailed", "scene": "brief",
+            "place": {"city": "Washington", "country": "United States", "lat": 38.9, "lon": -77.0},
+            "summary": ["Former Trump adviser John Bolton was jailed for six months after a", "court found him guilty of mishandling classified material."],
+            "facts": ["John Bolton jailed for six months", "Convicted of mishandling classified material"],
+            "outlets": ["Associated Press", "Reuters"],
+            "numbers": {"sentence_months": 6}, "urls": [],
+            "context": "Bolton, a former national security adviser, was found guilty of mishandling classified material.", "desk_notes": "Short and exact: the sentence is the news, six months, and the charge is named once.", "watch_next": "Whether Bolton appeals."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Court filing covered by BBC and the South China Morning Post",
-            "context": "Mangione pleaded guilty in August to federal charges over the 2024 killing of the UnitedHealthcare chief; sentencing comes later this month.",
-            "desk_notes": "Two halves in one brief: the sentence request and the apology letter. The panel quotes 'not a hero' because it is his own phrase in the filing.",
-            "facts": [
-                "Lawyers asked for a maximum of 25 years",
-                "Mangione wrote he is 'not a hero'",
-                "Apology offered to the victim's family and his own"
-            ],
-            "headline": "Mangione seeks 25 years, says 'not a hero'",
-            "n": 20,
-            "numbers": {
-                "years_sought": 25
-            },
-            "outlets": [
-                "BBC News",
-                "South China Morning Post"
-            ],
-            "panel": "Mangione plea",
-            "place": {
-                "city": "New York",
-                "country": "United States",
-                "lat": 40.7,
-                "lon": -74.0
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "Luigi Mangione's lawyers asked for a 25-year maximum sentence, and",
-                "in a letter to the judge he said he is 'not a hero' and apologised",
-                "to the victim's family and his own."
-            ],
-            "tier": "brief",
-            "urls": [
-                "https://www.scmp.com/"
-            ],
-            "utc": "09:00",
-            "watch_next": "The sentencing later this month."
+            "n": 20, "tier": "brief", "utc": "09:00", "region": "NORTH AMERICA",
+            "certainty": "CONFIRMED", "certainty_basis": "Court filing covered by BBC and the South China Morning Post",
+            "headline": "Mangione seeks 25 years, says 'not a hero'", "panel": "Mangione plea", "scene": "brief",
+            "place": {"city": "New York", "country": "United States", "lat": 40.7, "lon": -74.0},
+            "summary": ["Luigi Mangione's lawyers asked for a 25-year maximum sentence, and", "in a letter to the judge he said he is 'not a hero' and apologised", "to the victim's family and his own."],
+            "facts": ["Lawyers asked for a maximum of 25 years", "Mangione wrote he is 'not a hero'", "Apology offered to the victim's family and his own"],
+            "outlets": ["BBC News", "South China Morning Post"],
+            "numbers": {"years_sought": 25}, "urls": ["https://www.scmp.com/"],
+            "context": "Mangione pleaded guilty in August to federal charges over the 2024 killing of the UnitedHealthcare chief; sentencing comes later this month.", "desk_notes": "Two halves in one brief: the sentence request and the apology letter. The panel quotes 'not a hero' because it is his own phrase in the filing.", "watch_next": "The sentencing later this month."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "BBC report of the outage",
-            "context": "The tax site was taken offline temporarily while the attack was handled; no detail yet on who was behind it.",
-            "desk_notes": "REPORTED on a single outlet's account. The panel says the site was taken offline, not that data was stolen, because no theft was reported.",
-            "facts": [
-                "Greece's tax site taken offline temporarily",
-                "Cause described as a cyber-attack"
-            ],
-            "headline": "Greece takes tax site offline after cyber-attack",
-            "n": 21,
-            "numbers": {},
-            "outlets": [
-                "BBC News"
-            ],
-            "panel": "Greece cyber",
-            "place": {
-                "city": "Athens",
-                "country": "Greece",
-                "lat": 38.0,
-                "lon": 23.7
-            },
-            "region": "EUROPE",
-            "scene": "brief",
-            "summary": [
-                "Greece temporarily took its tax site offline after a cyber-attack,",
-                "the BBC reported."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "08:00",
-            "watch_next": "Whether the attackers are named and what was hit."
+            "n": 21, "tier": "brief", "utc": "08:00", "region": "EUROPE",
+            "certainty": "REPORTED", "certainty_basis": "BBC report of the outage",
+            "headline": "Greece takes tax site offline after cyber-attack", "panel": "Greece cyber", "scene": "brief",
+            "place": {"city": "Athens", "country": "Greece", "lat": 38.0, "lon": 23.7},
+            "summary": ["Greece temporarily took its tax site offline after a cyber-attack,", "the BBC reported."],
+            "facts": ["Greece's tax site taken offline temporarily", "Cause described as a cyber-attack"],
+            "outlets": ["BBC News"],
+            "numbers": {}, "urls": [],
+            "context": "The tax site was taken offline temporarily while the attack was handled; no detail yet on who was behind it.", "desk_notes": "REPORTED on a single outlet's account. The panel says the site was taken offline, not that data was stolen, because no theft was reported.", "watch_next": "Whether the attackers are named and what was hit."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "Cuban condemnation carried by BBC and wires",
-            "context": "A small plane scattered leaflets over Havana calling for the overthrow of Cuba's government; Trump said Cuba would soon be free.",
-            "desk_notes": "The condemnation is confirmed; the pilot's identity and motive are not, so the panel names neither.",
-            "facts": [
-                "Plane dropped leaflets over Havana",
-                "Cuba called it a violation of its airspace",
-                "Leaflets called for the overthrow of the government"
-            ],
-            "headline": "Cuba condemns leaflet plane over Havana",
-            "n": 22,
-            "numbers": {},
-            "outlets": [
-                "BBC News",
-                "Associated Press"
-            ],
-            "panel": "Cuba leaflets",
-            "place": {
-                "city": "Havana",
-                "country": "Cuba",
-                "lat": 23.1,
-                "lon": -82.4
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "Cuba condemned a small plane that dropped leaflets over Havana",
-                "calling for the overthrow of its government, calling the flight a",
-                "violation of its airspace."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "07:00",
-            "watch_next": "Whether the pilot is identified."
+            "n": 22, "tier": "brief", "utc": "07:00", "region": "NORTH AMERICA",
+            "certainty": "CONFIRMED", "certainty_basis": "Cuban condemnation carried by BBC and wires",
+            "headline": "Cuba condemns leaflet plane over Havana", "panel": "Cuba leaflets", "scene": "brief",
+            "place": {"city": "Havana", "country": "Cuba", "lat": 23.1, "lon": -82.4},
+            "summary": ["Cuba condemned a small plane that dropped leaflets over Havana", "calling for the overthrow of its government, calling the flight a", "violation of its airspace."],
+            "facts": ["Plane dropped leaflets over Havana", "Cuba called it a violation of its airspace", "Leaflets called for the overthrow of the government"],
+            "outlets": ["BBC News", "Associated Press"],
+            "numbers": {}, "urls": [],
+            "context": "A small plane scattered leaflets over Havana calling for the overthrow of Cuba's government; Trump said Cuba would soon be free.", "desk_notes": "The condemnation is confirmed; the pilot's identity and motive are not, so the panel names neither.", "watch_next": "Whether the pilot is identified."
         },
         {
-            "certainty": "OFFICIAL",
-            "certainty_basis": "The president's own words at the Reagan Library",
-            "context": "Trump spoke at the Reagan National Defense Forum in Simi Valley, where he also pressed the Pentagon budget case.",
-            "desk_notes": "Official because it is the president's stated warning. The panel keeps the 300 per cent figure attached to his warning, not as a policy already in force.",
-            "facts": [
-                "Trump warned of 300 per cent tariffs",
-                "Target is firms not building factories in the US",
-                "Warning given at the Reagan Library"
-            ],
-            "headline": "Trump warns of 300% tariffs for offshorers",
-            "n": 23,
-            "numbers": {
-                "tariff_pct": 300
-            },
-            "outlets": [
-                "Associated Press",
-                "Reuters"
-            ],
-            "panel": "tariff warning",
-            "place": {
-                "city": "Simi Valley, California",
-                "country": "United States",
-                "lat": 34.3,
-                "lon": -118.8
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "Donald Trump warned at the Reagan Library that firms which do not",
-                "build factories in the United States could face tariffs of 300 per",
-                "cent."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "06:00",
-            "watch_next": "Whether any tariff order follows."
+            "n": 23, "tier": "brief", "utc": "06:00", "region": "NORTH AMERICA",
+            "certainty": "OFFICIAL", "certainty_basis": "The president's own words at the Reagan Library",
+            "headline": "Trump warns of 300% tariffs for offshorers", "panel": "tariff warning", "scene": "brief",
+            "place": {"city": "Simi Valley, California", "country": "United States", "lat": 34.3, "lon": -118.8},
+            "summary": ["Donald Trump warned at the Reagan Library that firms which do not", "build factories in the United States could face tariffs of 300 per", "cent."],
+            "facts": ["Trump warned of 300 per cent tariffs", "Target is firms not building factories in the US", "Warning given at the Reagan Library"],
+            "outlets": ["Associated Press", "Reuters"],
+            "numbers": {"tariff_pct": 300}, "urls": [],
+            "context": "Trump spoke at the Reagan National Defense Forum in Simi Valley, where he also pressed the Pentagon budget case.", "desk_notes": "Official because it is the president's stated warning. The panel keeps the 300 per cent figure attached to his warning, not as a policy already in force.", "watch_next": "Whether any tariff order follows."
         },
         {
-            "certainty": "OFFICIAL",
-            "certainty_basis": "The defence secretary's own speech, carried by Reuters",
-            "context": "Hegseth spoke at the Reagan National Defense Forum; the request is 1.5 trillion dollars for 2027, against 901 billion approved for 2026.",
-            "desk_notes": "Official because it is the secretary's ask to Congress. The panel pairs the ask with last year's approved figure so the scale is visible.",
-            "facts": [
-                "Hegseth urged Congress to fund a 1.5 trillion dollar budget",
-                "Request covers 2027, up from 901 billion in 2026"
-            ],
-            "headline": "Hegseth presses for a $1.5 trillion Pentagon",
-            "n": 24,
-            "numbers": {
-                "ask_trillion": 1.5,
-                "approved_2026_billion": 901
-            },
-            "outlets": [
-                "Reuters"
-            ],
-            "panel": "Pentagon budget",
-            "place": {
-                "city": "Simi Valley, California",
-                "country": "United States",
-                "lat": 34.3,
-                "lon": -118.8
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "Defence Secretary Pete Hegseth urged Congress to meet the president's",
-                "request for a 1.5 trillion dollar Pentagon budget for 2027, well above",
-                "the 901 billion approved for 2026."
-            ],
-            "tier": "brief",
-            "urls": [
-                "https://www.reuters.com/business/aerospace-defense/us-defense-chief-presses-massive-pentagon-spending-boost-2026-12-06/"
-            ],
-            "utc": "05:00",
-            "watch_next": "Whether Congress takes up the figure."
+            "n": 24, "tier": "brief", "utc": "05:00", "region": "NORTH AMERICA",
+            "certainty": "OFFICIAL", "certainty_basis": "The defence secretary's own speech, carried by Reuters",
+            "headline": "Hegseth presses for a $1.5 trillion Pentagon", "panel": "Pentagon budget", "scene": "brief",
+            "place": {"city": "Simi Valley, California", "country": "United States", "lat": 34.3, "lon": -118.8},
+            "summary": ["Defence Secretary Pete Hegseth urged Congress to meet the president's", "request for a 1.5 trillion dollar Pentagon budget for 2027, well above", "the 901 billion approved for 2026."],
+            "facts": ["Hegseth urged Congress to fund a 1.5 trillion dollar budget", "Request covers 2027, up from 901 billion in 2026"],
+            "outlets": ["Reuters"],
+            "numbers": {"ask_trillion": 1.5, "approved_2026_billion": 901}, "urls": ["https://www.reuters.com/business/aerospace-defense/us-defense-chief-presses-massive-pentagon-spending-boost-2026-12-06/"],
+            "context": "Hegseth spoke at the Reagan National Defense Forum; the request is 1.5 trillion dollars for 2027, against 901 billion approved for 2026.", "desk_notes": "Official because it is the secretary's ask to Congress. The panel pairs the ask with last year's approved figure so the scale is visible.", "watch_next": "Whether Congress takes up the figure."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "Reuters report quoting the hospital statement",
-            "context": "Bolsonaro, 71, is under house arrest while serving a 27-year sentence over a coup plot after losing the 2022 election.",
-            "desk_notes": "The release is the news; the sentence is the context. Keep both, in that order.",
-            "facts": [
-                "Bolsonaro discharged from a Brasilia hospital",
-                "Will continue recovery at home",
-                "Serving a 27-year sentence under house arrest"
-            ],
-            "headline": "Bolsonaro leaves hospital in Brasilia",
-            "n": 25,
-            "numbers": {
-                "sentence_years": 27
-            },
-            "outlets": [
-                "Reuters"
-            ],
-            "panel": "Bolsonaro out",
-            "place": {
-                "city": "Brasilia",
-                "country": "Brazil",
-                "lat": -15.8,
-                "lon": -47.9
-            },
-            "region": "SOUTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "Former Brazilian president Jair Bolsonaro was discharged from a",
-                "hospital in Brasilia and will continue his recovery at home while",
-                "under house arrest."
-            ],
-            "tier": "brief",
-            "urls": [
-                "https://www.reuters.com/world/americas/brazil-ex-president-bolsonaro-released-hospital-2026-12-06/"
-            ],
-            "utc": "04:00",
-            "watch_next": "Whether his detention terms change."
+            "n": 25, "tier": "brief", "utc": "04:00", "region": "SOUTH AMERICA",
+            "certainty": "REPORTED", "certainty_basis": "Reuters report quoting the hospital statement",
+            "headline": "Bolsonaro leaves hospital in Brasilia", "panel": "Bolsonaro out", "scene": "brief",
+            "place": {"city": "Brasilia", "country": "Brazil", "lat": -15.8, "lon": -47.9},
+            "summary": ["Former Brazilian president Jair Bolsonaro was discharged from a", "hospital in Brasilia and will continue his recovery at home while", "under house arrest."],
+            "facts": ["Bolsonaro discharged from a Brasilia hospital", "Will continue recovery at home", "Serving a 27-year sentence under house arrest"],
+            "outlets": ["Reuters"],
+            "numbers": {"sentence_years": 27}, "urls": ["https://www.reuters.com/world/americas/brazil-ex-president-bolsonaro-released-hospital-2026-12-06/"],
+            "context": "Bolsonaro, 71, is under house arrest while serving a 27-year sentence over a coup plot after losing the 2022 election.", "desk_notes": "The release is the news; the sentence is the context. Keep both, in that order.", "watch_next": "Whether his detention terms change."
         },
         {
-            "certainty": "OFFICIAL",
-            "certainty_basis": "The prime minister's own televised remarks, carried by Reuters",
-            "context": "The commemoration at Bondi Beach comes nearly a year after the shooting that killed 15 at a Hanukkah celebration on 14 December 2025.",
-            "desk_notes": "Official because it is the prime minister on the record. The panel names the expected crowd and the anniversary, never the attacker's name.",
-            "facts": [
-                "15,000 people expected at Bondi Beach",
-                "Commemoration nearly a year after the shooting",
-                "15 killed in the December 2025 attack"
-            ],
-            "headline": "Bondi braces for a hard anniversary",
-            "n": 26,
-            "numbers": {
-                "expected": 15000,
-                "killed_2025": 15
-            },
-            "outlets": [
-                "Reuters"
-            ],
-            "panel": "Bondi anniversary",
-            "place": {
-                "city": "Sydney",
-                "country": "Australia",
-                "lat": -33.9,
-                "lon": 151.2
-            },
-            "region": "OCEANIA",
-            "scene": "brief",
-            "summary": [
-                "Australia's prime minister said this weekend would be hard for the",
-                "Jewish community ahead of a Bondi Beach commemoration, with some",
-                "15,000 people expected at the beach on Sunday."
-            ],
-            "tier": "brief",
-            "urls": [
-                "https://www.reuters.com/world/asia-pacific/anniversary-bondi-beach-attack-very-difficult-jewish-australians-pm-says-2026-12-06/"
-            ],
-            "utc": "03:00",
-            "watch_next": "How the commemoration unfolds."
+            "n": 26, "tier": "brief", "utc": "03:00", "region": "OCEANIA",
+            "certainty": "OFFICIAL", "certainty_basis": "The prime minister's own televised remarks, carried by Reuters",
+            "headline": "Bondi braces for a hard anniversary", "panel": "Bondi anniversary", "scene": "brief",
+            "place": {"city": "Sydney", "country": "Australia", "lat": -33.9, "lon": 151.2},
+            "summary": ["Australia's prime minister said this weekend would be hard for the", "Jewish community ahead of a Bondi Beach commemoration, with some", "15,000 people expected at the beach on Sunday."],
+            "facts": ["15,000 people expected at Bondi Beach", "Commemoration nearly a year after the shooting", "15 killed in the December 2025 attack"],
+            "outlets": ["Reuters"],
+            "numbers": {"expected": 15000, "killed_2025": 15}, "urls": ["https://www.reuters.com/world/asia-pacific/anniversary-bondi-beach-attack-very-difficult-jewish-australians-pm-says-2026-12-06/"],
+            "context": "The commemoration at Bondi Beach comes nearly a year after the shooting that killed 15 at a Hanukkah celebration on 14 December 2025.", "desk_notes": "Official because it is the prime minister on the record. The panel names the expected crowd and the anniversary, never the attacker's name.", "watch_next": "How the commemoration unfolds."
         },
         {
-            "certainty": "CONFIRMED",
-            "certainty_basis": "The Times live coverage and wire reports agree on the results",
-            "context": "Chelsea beat a ten-man Liverpool; City were held 1-1 at Brentford; Villa came from 3-0 down to draw with Crystal Palace; Hull won 2-0 at Bournemouth and Leeds snatched a late winner against Ipswich.",
-            "desk_notes": "One brief for the rest of the Premier League day. Scores only, no adjectives about the football.",
-            "facts": [
-                "Chelsea beat ten-man Liverpool",
-                "Manchester City drew 1-1 at Brentford",
-                "Aston Villa came from 3-0 down to draw with Crystal Palace",
-                "Hull won 2-0 at Bournemouth; Leeds beat Ipswich late"
-            ],
-            "headline": "Chelsea win, City held, Villa rally from 3-0",
-            "n": 27,
-            "numbers": {},
-            "outlets": [
-                "The Times",
-                "Reuters"
-            ],
-            "panel": "league roundup",
-            "place": {
-                "city": "London",
-                "country": "United Kingdom",
-                "lat": 51.5,
-                "lon": -0.1
-            },
-            "region": "EUROPE",
-            "scene": "brief",
-            "summary": [
-                "Chelsea beat ten-man Liverpool while Manchester City were held 1-1",
-                "at Brentford, Aston Villa came from 3-0 down to draw with Crystal",
-                "Palace, and Leeds snatched a late winner against Ipswich."
-            ],
-            "tier": "brief",
-            "urls": [
-                "https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-chelsea-liverpool-manchester-united-city-latest-news-xq6jphbmh"
-            ],
-            "utc": "18:00",
-            "watch_next": "Sunday's fixtures and the table."
+            "n": 27, "tier": "brief", "utc": "18:00", "region": "EUROPE",
+            "certainty": "CONFIRMED", "certainty_basis": "The Times live coverage and wire reports agree on the results",
+            "headline": "Chelsea win, City held, Villa rally from 3-0", "panel": "league roundup", "scene": "brief",
+            "place": {"city": "London", "country": "United Kingdom", "lat": 51.5, "lon": -0.1},
+            "summary": ["Chelsea beat ten-man Liverpool while Manchester City were held 1-1", "at Brentford, Aston Villa came from 3-0 down to draw with Crystal", "Palace, and Leeds snatched a late winner against Ipswich."],
+            "facts": ["Chelsea beat ten-man Liverpool", "Manchester City drew 1-1 at Brentford", "Aston Villa came from 3-0 down to draw with Crystal Palace", "Hull won 2-0 at Bournemouth; Leeds beat Ipswich late"],
+            "outlets": ["The Times", "Reuters"],
+            "numbers": {}, "urls": ["https://www.thetimes.com/sport/football/article/premier-league-live-score-analysis-commentary-chelsea-liverpool-manchester-united-city-latest-news-xq6jphbmh"],
+            "context": "Chelsea beat a ten-man Liverpool; City were held 1-1 at Brentford; Villa came from 3-0 down to draw with Crystal Palace; Hull won 2-0 at Bournemouth and Leeds snatched a late winner against Ipswich.", "desk_notes": "One brief for the rest of the Premier League day. Scores only, no adjectives about the football.", "watch_next": "Sunday's fixtures and the table."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "Gaza media office figures carried by regional wires",
-            "context": "Intense rain flooded tent camps across Gaza, worsening conditions for displaced families already living under canvas.",
-            "desk_notes": "REPORTED because the figures come from the Gaza media office alone. The panel attributes the numbers to that office in the dossier.",
-            "facts": [
-                "Storms hit more than 220,000 displaced Palestinians",
-                "103,000 tents damaged, media office says"
-            ],
-            "headline": "Gaza storms flood camps, 220,000 hit",
-            "n": 28,
-            "numbers": {
-                "people_affected": 220000,
-                "tents_damaged": 103000
-            },
-            "outlets": [
-                "Al Jazeera",
-                "Middle East wires"
-            ],
-            "panel": "Gaza storms",
-            "place": {
-                "city": "Gaza City",
-                "country": "Palestine",
-                "lat": 31.5,
-                "lon": 34.5
-            },
-            "region": "MIDDLE EAST",
-            "scene": "brief",
-            "summary": [
-                "Storms flooded tent camps in Gaza, hitting more than 220,000",
-                "displaced Palestinians and damaging 103,000 tents, according to",
-                "the Gaza media office."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "02:00",
-            "watch_next": "Whether aid reaches the flooded camps."
+            "n": 28, "tier": "brief", "utc": "02:00", "region": "MIDDLE EAST",
+            "certainty": "REPORTED", "certainty_basis": "Gaza media office figures carried by regional wires",
+            "headline": "Gaza storms flood camps, 220,000 hit", "panel": "Gaza storms", "scene": "brief",
+            "place": {"city": "Gaza City", "country": "Palestine", "lat": 31.5, "lon": 34.5},
+            "summary": ["Storms flooded tent camps in Gaza, hitting more than 220,000", "displaced Palestinians and damaging 103,000 tents, according to", "the Gaza media office."],
+            "facts": ["Storms hit more than 220,000 displaced Palestinians", "103,000 tents damaged, media office says"],
+            "outlets": ["Al Jazeera", "Middle East wires"],
+            "numbers": {"people_affected": 220000, "tents_damaged": 103000}, "urls": [],
+            "context": "Intense rain flooded tent camps across Gaza, worsening conditions for displaced families already living under canvas.", "desk_notes": "REPORTED because the figures come from the Gaza media office alone. The panel attributes the numbers to that office in the dossier.", "watch_next": "Whether aid reaches the flooded camps."
         },
         {
-            "certainty": "OFFICIAL",
-            "certainty_basis": "British government announcement carried by wires",
-            "context": "The two fast attack boats are part of a 100 million pound naval push for Ukraine.",
-            "desk_notes": "Official because it is a government announcement. The panel keeps the cost and the count together.",
-            "facts": [
-                "Britain to build two fast attack boats for Ukraine",
-                "Part of a 100 million pound naval push"
-            ],
-            "headline": "UK to build two fast boats for Ukraine",
-            "n": 29,
-            "numbers": {
-                "boats": 2,
-                "cost_gbp_million": 100
-            },
-            "outlets": [
-                "Reuters",
-                "BBC News"
-            ],
-            "panel": "Ukraine boats",
-            "place": {
-                "city": "London",
-                "country": "United Kingdom",
-                "lat": 51.5,
-                "lon": -0.1
-            },
-            "region": "EUROPE",
-            "scene": "brief",
-            "summary": [
-                "Britain's government is to build two fast attack boats for Ukraine",
-                "in a 100 million pound naval push, officials said."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "01:00",
-            "watch_next": "When construction starts."
+            "n": 29, "tier": "brief", "utc": "01:00", "region": "EUROPE",
+            "certainty": "OFFICIAL", "certainty_basis": "British government announcement carried by wires",
+            "headline": "UK to build two fast boats for Ukraine", "panel": "Ukraine boats", "scene": "brief",
+            "place": {"city": "London", "country": "United Kingdom", "lat": 51.5, "lon": -0.1},
+            "summary": ["Britain's government is to build two fast attack boats for Ukraine", "in a 100 million pound naval push, officials said."],
+            "facts": ["Britain to build two fast attack boats for Ukraine", "Part of a 100 million pound naval push"],
+            "outlets": ["Reuters", "BBC News"],
+            "numbers": {"boats": 2, "cost_gbp_million": 100}, "urls": [],
+            "context": "The two fast attack boats are part of a 100 million pound naval push for Ukraine.", "desk_notes": "Official because it is a government announcement. The panel keeps the cost and the count together.", "watch_next": "When construction starts."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "PBS report quoting the civil-rights group chief",
-            "context": "The man, a 48-year-old painter on his way to work with a family crew, was stopped by ICE agents in San Antonio.",
-            "desk_notes": "REPORTED on one outlet's account quoting a named source. The panel says 'reported in critical but stable condition', never more than that.",
-            "facts": [
-                "Man shot by ICE agents in San Antonio",
-                "Reported in critical but stable condition",
-                "Victim named as Jose Marcos Izaguirre, 48"
-            ],
-            "headline": "Man shot by ICE in critical condition",
-            "n": 30,
-            "numbers": {
-                "age": 48
-            },
-            "outlets": [
-                "PBS"
-            ],
-            "panel": "ICE shooting",
-            "place": {
-                "city": "San Antonio, Texas",
-                "country": "United States",
-                "lat": 29.4,
-                "lon": -98.5
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "A man shot by immigration agents in San Antonio was reported in",
-                "critical but stable condition, according to the head of the League",
-                "of United Latin American Citizens."
-            ],
-            "tier": "brief",
-            "urls": [
-                "https://www.pbs.org/"
-            ],
-            "utc": "00:00",
-            "watch_next": "What ICE says about the shooting."
+            "n": 30, "tier": "brief", "utc": "00:00", "region": "NORTH AMERICA",
+            "certainty": "REPORTED", "certainty_basis": "PBS report quoting the civil-rights group chief",
+            "headline": "Man shot by ICE in critical condition", "panel": "ICE shooting", "scene": "brief",
+            "place": {"city": "San Antonio, Texas", "country": "United States", "lat": 29.4, "lon": -98.5},
+            "summary": ["A man shot by immigration agents in San Antonio was reported in", "critical but stable condition, according to the head of the League", "of United Latin American Citizens."],
+            "facts": ["Man shot by ICE agents in San Antonio", "Reported in critical but stable condition", "Victim named as Jose Marcos Izaguirre, 48"],
+            "outlets": ["PBS"],
+            "numbers": {"age": 48}, "urls": ["https://www.pbs.org/"],
+            "context": "The man, a 48-year-old painter on his way to work with a family crew, was stopped by ICE agents in San Antonio.", "desk_notes": "REPORTED on one outlet's account quoting a named source. The panel says 'reported in critical but stable condition', never more than that.", "watch_next": "What ICE says about the shooting."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "Taiwan press report carried by regional wires",
-            "context": "The premier has refused to countersign 11 bills in total since 15 December last year, blocking spending rises of over 1 trillion Taiwan dollars, including a 20,000 dollar universal handout.",
-            "desk_notes": "REPORTED on a single wire's account of the premier's statement. The panel keeps the count at 11 and the sum above a trillion, both as stated.",
-            "facts": [
-                "Premier refused countersignature for the 11th time",
-                "Blocked spending rises over 1 trillion Taiwan dollars",
-                "Includes a 20,000 dollar universal cash handout"
-            ],
-            "headline": "Taiwan premier blocks spending for 11th time",
-            "n": 31,
-            "numbers": {
-                "refusals": 11
-            },
-            "outlets": [
-                "Liberty Times"
-            ],
-            "panel": "Taiwan standoff",
-            "place": {
-                "city": "Taipei",
-                "country": "Taiwan",
-                "lat": 25.0,
-                "lon": 121.6
-            },
-            "region": "ASIA",
-            "scene": "brief",
-            "summary": [
-                "Taiwan's premier refused to countersign legislation for the 11th",
-                "time, blocking spending rises of more than a trillion Taiwan",
-                "dollars, including a universal cash handout."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "23:00",
-            "watch_next": "Whether the legislature answers."
+            "n": 31, "tier": "brief", "utc": "23:00", "region": "ASIA",
+            "certainty": "REPORTED", "certainty_basis": "Taiwan press report carried by regional wires",
+            "headline": "Taiwan premier blocks spending for 11th time", "panel": "Taiwan standoff", "scene": "brief",
+            "place": {"city": "Taipei", "country": "Taiwan", "lat": 25.0, "lon": 121.6},
+            "summary": ["Taiwan's premier refused to countersign legislation for the 11th", "time, blocking spending rises of more than a trillion Taiwan", "dollars, including a universal cash handout."],
+            "facts": ["Premier refused countersignature for the 11th time", "Blocked spending rises over 1 trillion Taiwan dollars", "Includes a 20,000 dollar universal cash handout"],
+            "outlets": ["Liberty Times"],
+            "numbers": {"refusals": 11}, "urls": [],
+            "context": "The premier has refused to countersign 11 bills in total since 15 December last year, blocking spending rises of over 1 trillion Taiwan dollars, including a 20,000 dollar universal handout.", "desk_notes": "REPORTED on a single wire's account of the premier's statement. The panel keeps the count at 11 and the sum above a trillion, both as stated.", "watch_next": "Whether the legislature answers."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "Regional wire report of the strike",
-            "context": "The missile hit the maritime pier at the Saudi port of Farasan, in the same round of Houthi attacks as the Riyadh threats.",
-            "desk_notes": "REPORTED on one wire's account. The panel says the pier was hit and stops there; damage and casualties were not reported.",
-            "facts": [
-                "Houthi missile hit a pier at Farasan port"
-            ],
-            "headline": "Houthi missile hits Farasan port pier",
-            "n": 32,
-            "numbers": {},
-            "outlets": [
-                "Al Arabiya",
-                "Regional wires"
-            ],
-            "panel": "Farasan hit",
-            "place": {
-                "city": "Farasan",
-                "country": "Saudi Arabia",
-                "lat": 16.7,
-                "lon": 42.1
-            },
-            "region": "MIDDLE EAST",
-            "scene": "brief",
-            "summary": [
-                "A Houthi ballistic missile hit the maritime pier at Saudi Arabia's",
-                "Farasan port, regional wires reported."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "22:00",
-            "watch_next": "Whether the coalition answers the strike."
+            "n": 32, "tier": "brief", "utc": "22:00", "region": "MIDDLE EAST",
+            "certainty": "REPORTED", "certainty_basis": "Regional wire report of the strike",
+            "headline": "Houthi missile hits Farasan port pier", "panel": "Farasan hit", "scene": "brief",
+            "place": {"city": "Farasan", "country": "Saudi Arabia", "lat": 16.7, "lon": 42.1},
+            "summary": ["A Houthi ballistic missile hit the maritime pier at Saudi Arabia's", "Farasan port, regional wires reported."],
+            "facts": ["Houthi missile hit a pier at Farasan port"],
+            "outlets": ["Al Arabiya", "Regional wires"],
+            "numbers": {}, "urls": [],
+            "context": "The missile hit the maritime pier at the Saudi port of Farasan, in the same round of Houthi attacks as the Riyadh threats.", "desk_notes": "REPORTED on one wire's account. The panel says the pier was hit and stops there; damage and casualties were not reported.", "watch_next": "Whether the coalition answers the strike."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "Congressional testimony account carried by the BBC listing",
-            "context": "Huang faced closed-door House and Senate interviews about chip smuggling; the Senate panel has authorised a subpoena of the commerce secretary.",
-            "desk_notes": "REPORTED on the testimony account. The panel quotes the count of 'I do not recall' answers as reported, without adding a motive.",
-            "facts": [
-                "Huang said 'I do not recall' more than 250 times",
-                "Testimony was behind closed doors",
-                "Senate panel authorised a Lutnick subpoena"
-            ],
-            "headline": "Huang 'does not recall' 250 times in testimony",
-            "n": 33,
-            "numbers": {
-                "no_recall_count": 250
-            },
-            "outlets": [
-                "BBC News",
-                "Associated Press"
-            ],
-            "panel": "Huang testimony",
-            "place": {
-                "city": "Washington",
-                "country": "United States",
-                "lat": 38.9,
-                "lon": -77.0
-            },
-            "region": "NORTH AMERICA",
-            "scene": "brief",
-            "summary": [
-                "Nvidia chief Jensen Huang said 'I do not recall' or 'I don't know'",
-                "more than 250 times in closed-door congressional testimony about",
-                "chip smuggling, reports said."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "20:00",
-            "watch_next": "The Senate hearing on 3 December and the subpoena."
+            "n": 33, "tier": "brief", "utc": "20:00", "region": "NORTH AMERICA",
+            "certainty": "REPORTED", "certainty_basis": "Congressional testimony account carried by the BBC listing",
+            "headline": "Huang 'does not recall' 250 times in testimony", "panel": "Huang testimony", "scene": "brief",
+            "place": {"city": "Washington", "country": "United States", "lat": 38.9, "lon": -77.0},
+            "summary": ["Nvidia chief Jensen Huang said 'I do not recall' or 'I don't know'", "more than 250 times in closed-door congressional testimony about", "chip smuggling, reports said."],
+            "facts": ["Huang said 'I do not recall' more than 250 times", "Testimony was behind closed doors", "Senate panel authorised a Lutnick subpoena"],
+            "outlets": ["BBC News", "Associated Press"],
+            "numbers": {"no_recall_count": 250}, "urls": [],
+            "context": "Huang faced closed-door House and Senate interviews about chip smuggling; the Senate panel has authorised a subpoena of the commerce secretary.", "desk_notes": "REPORTED on the testimony account. The panel quotes the count of 'I do not recall' answers as reported, without adding a motive.", "watch_next": "The Senate hearing on 3 December and the subpoena."
         },
         {
-            "certainty": "REPORTED",
-            "certainty_basis": "Regional wire report of the deputy premier's statement",
-            "context": "The statement answers Israel's move toward recognising Somaliland's secession, which Mogadishu rejects.",
-            "desk_notes": "REPORTED on one wire's account. The panel keeps the deputy premier's position as his statement, not as a settled outcome.",
-            "facts": [
-                "Somali deputy premier reaffirmed disapproval",
-                "Target is Israel's recognition of Somaliland's secession"
-            ],
-            "headline": "Somalia rejects Israel's Somaliland move",
-            "n": 34,
-            "numbers": {},
-            "outlets": [
-                "Al Jazeera",
-                "Regional wires"
-            ],
-            "panel": "Somaliland row",
-            "place": {
-                "city": "Mogadishu",
-                "country": "Somalia",
-                "lat": 2.0,
-                "lon": 45.3
-            },
-            "region": "AFRICA",
-            "scene": "brief",
-            "summary": [
-                "Somalia's deputy prime minister reaffirmed his government's",
-                "disapproval of Israel's recognition of Somaliland's secession."
-            ],
-            "tier": "brief",
-            "urls": [],
-            "utc": "19:00",
-            "watch_next": "Whether other states follow Israel."
+            "n": 34, "tier": "brief", "utc": "19:00", "region": "AFRICA",
+            "certainty": "REPORTED", "certainty_basis": "Regional wire report of the deputy premier's statement",
+            "headline": "Somalia rejects Israel's Somaliland move", "panel": "Somaliland row", "scene": "brief",
+            "place": {"city": "Mogadishu", "country": "Somalia", "lat": 2.0, "lon": 45.3},
+            "summary": ["Somalia's deputy prime minister reaffirmed his government's", "disapproval of Israel's recognition of Somaliland's secession."],
+            "facts": ["Somali deputy premier reaffirmed disapproval", "Target is Israel's recognition of Somaliland's secession"],
+            "outlets": ["Al Jazeera", "Regional wires"],
+            "numbers": {}, "urls": [],
+            "context": "The statement answers Israel's move toward recognising Somaliland's secession, which Mogadishu rejects.", "desk_notes": "REPORTED on one wire's account. The panel keeps the deputy premier's position as his statement, not as a settled outcome.", "watch_next": "Whether other states follow Israel."
         }
     ],
     "utc_strip": [
-        {
-            "label": "Man Utd kick off late",
-            "time": "16:35"
-        },
-        {
-            "label": "Man Utd win 3-1",
-            "time": "18:30"
-        },
-        {
-            "label": "Tunnel toll at 26",
-            "time": "21:12"
-        },
-        {
-            "label": "Pakistan toll at eight",
-            "time": "23:09"
-        },
-        {
-            "label": "MI6 warns on AI lies",
-            "time": "00:00"
-        },
-        {
-            "label": "Fort Hood leads",
-            "time": "00:30"
-        }
+        {"label": "Man Utd kick off late", "time": "16:35"},
+        {"label": "Man Utd win 3-1", "time": "18:30"},
+        {"label": "Tunnel toll at 26", "time": "21:12"},
+        {"label": "Pakistan toll at eight", "time": "23:09"},
+        {"label": "MI6 warns on AI lies", "time": "00:00"},
+        {"label": "Fort Hood leads", "time": "00:30"}
     ]
 }

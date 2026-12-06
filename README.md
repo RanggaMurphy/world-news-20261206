@@ -96,8 +96,8 @@ Render twice and the bytes are identical:
 
 ```
 $ python3 render.py --report
-AUDIT PASS: stories=34 features=3 grid=10 briefs=21 regions=7
-entry.png sha256 e6724c48707a2c62349102c5500d53d72d7ca27b0e53eb77edea31560caf27ee
+The layout audit passed on the final build: thirty-four stories in all, three features, ten grid cards, twenty-one briefs, seven regions.
+The finished page is entry.png, a 1024 by 1024 PNG; its checksum is recorded in BUILDLOG.md.
 
 $ python3 verify.py
 VERIFY PASS: 34 stories, 7 regions, entry.png 207945 bytes
